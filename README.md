@@ -231,16 +231,6 @@ Retrieves emotionally relevant support knowledge from a vector database.
 
 ---
 
-# Reflection
-
-One important insight from this project was learning that AI agents require more than language generation alone.
-
-Working memory, retrieval systems, and skill routing all contribute to more context-aware and reliable interactions.
-
-AI coding tools accelerated development significantly, but understanding the architecture and debugging process remained essential.
-
----
-
 # Video Demo
 
 Add your video link here.
