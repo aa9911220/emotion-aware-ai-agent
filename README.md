@@ -231,6 +231,15 @@ Retrieves emotionally relevant support knowledge from a vector database.
 
 ---
 
+# Video Demo
+
+
+```text
+https://youtu.be/oJALX5fE3FY
+```
+
+---
+
 # Report
 
 The report for this assignment is included in the repository as:
